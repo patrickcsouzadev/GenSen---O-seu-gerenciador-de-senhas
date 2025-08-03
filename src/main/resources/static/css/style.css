@@ -1,0 +1,278 @@
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --card-bg: #ffffff;
+    --border-color: #dee2e6;
+    --input-bg: #ffffff;
+    --input-border: #ced4da;
+    --input-focus-border: #007bff;
+    --link-color: #007bff;
+    --navbar-bg: #007bff;
+}
+
+[data-theme="dark"] {
+    --bg-color: #0d1117;
+    --text-color: #f0f6fc;
+    --card-bg: #21262d;
+    --border-color: #30363d;
+    --input-bg: #21262d;
+    --input-border: #30363d;
+    --input-focus-border: #58a6ff;
+    --link-color: #58a6ff;
+    --navbar-bg: #161b22;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+body.dark,
+[data-theme="dark"] body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.dark .card,
+[data-theme="dark"] .card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.dark .form-control,
+[data-theme="dark"] .form-control,
+.dark input,
+[data-theme="dark"] input,
+.dark textarea,
+[data-theme="dark"] textarea,
+.dark select,
+[data-theme="dark"] select {
+    background-color: var(--input-bg);
+    border: 1px solid var(--input-border);
+    color: var(--text-color);
+}
+
+.dark .form-control:focus,
+[data-theme="dark"] .form-control:focus,
+.dark input:focus,
+[data-theme="dark"] input:focus {
+    background-color: var(--input-bg);
+    border-color: var(--input-focus-border);
+    color: var(--text-color);
+    box-shadow: 0 0 0 0.2rem rgba(88, 166, 255, 0.25);
+}
+
+.dark input::placeholder,
+[data-theme="dark"] input::placeholder,
+.dark textarea::placeholder,
+[data-theme="dark"] textarea::placeholder {
+    color: #8b949e;
+    opacity: 1;
+}
+
+.dark label,
+[data-theme="dark"] label,
+.dark .form-label,
+[data-theme="dark"] .form-label {
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.dark a,
+[data-theme="dark"] a {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+.dark a:hover,
+[data-theme="dark"] a:hover {
+    color: #79c0ff;
+    text-decoration: underline;
+}
+
+.dark .btn-primary,
+[data-theme="dark"] .btn-primary {
+    background-color: #238be6;
+    border-color: #1f7ec6;
+    color: white;
+}
+
+.dark .btn-primary:hover,
+[data-theme="dark"] .btn-primary:hover {
+    background-color: #1f7ec6;
+    border-color: #1a6fb0;
+    color: white;
+}
+
+.dark .btn-outline-secondary,
+[data-theme="dark"] .btn-outline-secondary {
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+.dark .btn-outline-secondary:hover,
+[data-theme="dark"] .btn-outline-secondary:hover {
+    background-color: var(--border-color);
+    color: var(--text-color);
+}
+
+.dark .btn-outline-primary,
+[data-theme="dark"] .btn-outline-primary {
+    color: var(--link-color);
+    border-color: var(--link-color);
+}
+
+.dark .btn-outline-danger,
+[data-theme="dark"] .btn-outline-danger {
+    color: #f85149;
+    border-color: #f85149;
+}
+
+.dark .alert-danger,
+[data-theme="dark"] .alert-danger {
+    background-color: #442c2e;
+    border-color: #f85149;
+    color: #ffd6d9;
+}
+
+.dark .alert-success,
+[data-theme="dark"] .alert-success {
+    background-color: #2d4a2e;
+    border-color: #56d364;
+    color: #aff5b4;
+}
+
+.dark .alert-warning,
+[data-theme="dark"] .alert-warning {
+    background-color: #4d4106;
+    border-color: #e3b341;
+    color: #fff5b1;
+}
+
+.dark .navbar,
+[data-theme="dark"] .navbar {
+    background-color: var(--navbar-bg);
+}
+
+.dark .navbar-brand,
+[data-theme="dark"] .navbar-brand {
+    color: var(--text-color);
+}
+
+.dark .password-item,
+[data-theme="dark"] .password-item {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.dark .password-field,
+[data-theme="dark"] .password-field {
+    font-family: 'Courier New', monospace;
+    background-color: #2d333b;
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+.dark .toggle-password-btn,
+[data-theme="dark"] .toggle-password-btn,
+.dark .copy-password-btn,
+[data-theme="dark"] .copy-password-btn {
+    background-color: #373e47;
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+.dark .delete-btn,
+[data-theme="dark"] .delete-btn {
+    color: #f85149;
+    border-color: #f85149;
+}
+
+.dark .text-muted,
+[data-theme="dark"] .text-muted {
+    color: #8b949e !important;
+}
+
+.dark .spinner-border,
+[data-theme="dark"] .spinner-border {
+    color: var(--link-color);
+}
+
+.dark .btn:hover,
+[data-theme="dark"] .btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+.dark .card:hover,
+[data-theme="dark"] .card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    border-color: #484f58;
+}
+
+.password-field {
+    font-family: 'Courier New', monospace;
+}
+
+.btn {
+    transition: all 0.2s ease;
+}
+
+.fade-in {
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .card-body .row .col-md-4,
+    .card-body .row .col-md-6,
+    .card-body .row .col-md-8 {
+        margin-bottom: 1rem;
+    }
+
+    .dark .password-item,
+    [data-theme="dark"] .password-item {
+        margin-bottom: 1rem;
+    }
+}
+
+.dark ::-webkit-scrollbar,
+[data-theme="dark"] ::-webkit-scrollbar {
+    width: 8px;
+}
+
+.dark ::-webkit-scrollbar-track,
+[data-theme="dark"] ::-webkit-scrollbar-track {
+    background: var(--bg-color);
+}
+
+.dark ::-webkit-scrollbar-thumb,
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+    background: #484f58;
+    border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover,
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+    background: #6e7681;
+}

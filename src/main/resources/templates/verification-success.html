@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GenSen - Verificação Concluída</title>
+  <link href="/webjars/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container vh-100 d-flex align-items-center justify-content-center">
+  <div class="card text-center">
+    <div class="card-body p-5">
+      <h1 class="text-success mb-4">✅ Email Verificado!</h1>
+      <p th:text="${message}" class="mb-4"></p>
+      <a href="/login" class="btn btn-primary">Fazer Login</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
